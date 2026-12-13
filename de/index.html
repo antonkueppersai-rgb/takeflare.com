@@ -3,23 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Takeflare · Mehr Kunden finden Sie und wählen Sie</title>
-<meta name="description" content="Takeflare baut Google-Profil, Website und wöchentliche Posts für Salons, Studios, Läden und Kreative. Remote, auf Deutsch, Englisch und Russisch.">
+<title>Takeflare · Gefunden und gewählt werden</title>
+<meta name="description" content="Google-Profile, Websites und Posts für lokale Betriebe und Kreative, eingerichtet von einer Person in Berlin. Erst der kostenlose Check, Profil ab 249 €.">
 <link rel="canonical" href="https://takeflare.com/de/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
-<meta name="theme-color" content="#FBF6EF">
-<script>/* Light from 07:00 to 21:00 on the visitor's clock, dark the rest of the night */
-(function () { var h = new Date().getHours(), t = h >= 7 && h < 21 ? "light" : "dark", q = /[?&]theme=(light|dark)/.exec(location.search); if (q) t = q[1]; document.documentElement.setAttribute("data-theme", t);
-  var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "light" ? "#FBF6EF" : "#15101A"); })();</script>
+<link rel="preload" href="/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/wall.css">
+<meta name="theme-color" content="#1E1425">
+<script>document.documentElement.className += " js anim";</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://takeflare.com/de/">
 <meta property="og:title" content="Takeflare · Gefunden und gewählt werden">
-<meta property="og:description" content="Google-Profil, Website und Posts für Salons, Studios, Läden und Kreative. Eine Person, vom ersten Gespräch bis zum Posting, remote.">
+<meta property="og:description" content="Echte Arbeit, feste Preise: Google-Profile, Websites und Posts für lokale Betriebe und Kreative. Erst der kostenlose Google-Check.">
 <meta property="og:image" content="https://takeflare.com/og-image.png">
 <!-- seo:start (written by scripts/site_seo.py, edit .claude/skills/site-seo/sites/takeflare.json) -->
 <link rel="alternate" hreflang="en" href="https://takeflare.com/">
@@ -36,7 +35,7 @@
    "@id": "https://takeflare.com/#business",
    "name": "Takeflare",
    "url": "https://takeflare.com/de/",
-   "description": "Takeflare baut Google-Profil, Website und wöchentliche Posts für Salons, Studios, Läden und Kreative. Remote, auf Deutsch, Englisch und Russisch.",
+   "description": "Google-Profile, Websites und Posts für lokale Betriebe und Kreative, eingerichtet von einer Person in Berlin. Erst der kostenlose Check, Profil ab 249 €.",
    "logo": "https://takeflare.com/apple-touch-icon.png",
    "image": "https://takeflare.com/og-image.png",
    "email": "anton@takeflare.com",
@@ -137,18 +136,18 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Warum kostet der Start 690 €?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Takeflare ist neu, und ich möchte drei Betriebe zeigen können. Die ersten drei bekommen das ganze Startpaket für 690 € statt 1.249 €. Im Gegenzug darf ich Ihr Vorher und Nachher und ein kurzes Zitat von Ihnen auf dieser Seite zeigen, als Gründungskunde gekennzeichnet. Nach drei Kunden gilt wieder 1.249 €."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Ist der Google-Check wirklich kostenlos?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Ja. Sie schicken den Link, ich schicke Ihnen die fünf Punkte und was zu tun ist. Kein Gespräch, und nichts weiter, außer Sie schreiben zurück."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Warum kostet der Start 690 €?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Takeflare ist neu, und ich möchte drei Betriebe zeigen können. Die ersten drei bekommen das ganze Startpaket für 690 €. Danach kostet es 1.249 €. Im Gegenzug darf ich Ihr Vorher und Nachher und ein kurzes Zitat von Ihnen auf dieser Seite zeigen, als Gründungskunde gekennzeichnet."
      }
     },
     {
@@ -196,7 +195,7 @@
      "name": "Kann ich mit einem einzelnen Teil anfangen?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Klar. Viele starten mit dem Google-Profil, weil Kunden aus der Nähe dort zuerst schauen."
+      "text": "Klar. Das Google-Profil ist der übliche erste Schritt, weil Kunden aus der Nähe dort oft zuerst schauen."
      }
     }
    ]
@@ -210,226 +209,156 @@
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
-<header class="nav" id="top">
-  <div class="wrap">
+<header class="nav">
+  <div class="nav-in">
     <a class="wm" href="/de/" aria-label="takeflare, zur Startseite">t<b>ak</b>eflare</a>
     <ul>
-      <li><a href="#ablauf">Ablauf</a></li>
-      <li><a href="#preise">Preise</a></li>
       <li><a href="#arbeiten">Arbeiten</a></li>
+      <li><a href="#preise">Preise</a></li>
+      <li><a href="#ablauf">Ablauf</a></li>
       <li><a href="#ueber">Über mich</a></li>
     </ul>
-    <div class="lang" aria-label="Sprache"><a href="/" lang="en" hreflang="en">EN</a><a href="/de/" aria-current="page" lang="de">DE</a></div>
-    <a class="btn btn-main" href="#check">Gratis Google-Check</a>
+    <nav class="lang" aria-label="Sprache"><a href="/" lang="en" hreflang="en">EN</a><a href="/de/" aria-current="page" lang="de">DE</a></nav>
+    <a class="btn" href="#check">Gratis Google-Check</a>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <p class="hello"><img src="/img/anton.jpg" alt="" width="56" height="56">Hallo, ich bin Anton.</p>
-      <h1>Für Salons, Studios und Läden: gefunden und <em>gewählt</em> werden.</h1>
-      <p class="lead">Ich richte Ihr Google-Profil ein, baue eine Website, der man vertraut, und plane jede Woche neue Posts. Danach halte ich alles aktuell. Für inhabergeführte Betriebe und Kreative, auf Deutsch, Englisch oder Russisch.</p>
-      <div class="ctas">
-        <a class="btn btn-main" href="#check">Kostenloser Google-Check <span class="arrow">→</span></a>
-        <a class="btn btn-line" href="#preise">Preise ansehen</a>
-      </div>
-      <ul class="facts">
-        <li>Alle Konten gehören Ihnen</li>
-        <li>Feste Preise</li>
-        <li>Deutsch · English · Русский</li>
-      </ul>
-    </div>
-    <figure class="portrait">
-      <img src="/img/anton.jpg" alt="Anton Küppers, der Takeflare betreibt" width="640" height="800">
-      <span class="badge"><img src="/mark.svg" alt="" width="40" height="40"></span>
-      <figcaption class="sticker">Eine Person, von Anfang bis Ende<small>Kein Account-Manager dazwischen</small></figcaption>
-    </figure>
+<section class="wall" id="arbeiten" aria-labelledby="wall-h">
+  <div>
+    <p class="kicker">Aktuelle Arbeiten · 5 Projekte, 3 davon eigene</p>
+    <h1 id="wall-h">Echte Arbeit. <em>Feste</em> Preise.</h1>
+  </div>
+  <p class="sub">Google-Profile, Websites und Posts für lokale Betriebe, von einer Person in Berlin.</p>
+  <div class="filters" role="group" aria-label="Projekte filtern">
+    <button type="button" aria-pressed="true" data-f="all">Alle<sup aria-hidden="true">5</sup><span class="vh"> (5 Projekte)</span></button>
+    <button type="button" aria-pressed="false" data-f="local">Lokaler Betrieb<sup aria-hidden="true">1</sup><span class="vh"> (1 Projekt)</span></button>
+    <button type="button" aria-pressed="false" data-f="creator">Kreative<sup aria-hidden="true">2</sup><span class="vh"> (2 Projekte)</span></button>
+    <button type="button" aria-pressed="false" data-f="brand">Marke<sup aria-hidden="true">2</sup><span class="vh"> (2 Projekte)</span></button>
+  </div>
+  <p class="vh" role="status" id="fstat" data-msg="{n} von 5 Projekten sichtbar"></p>
+
+  <ol class="index">
+    <li class="row" data-k="local"><a href="#case-beauty" data-peek="/img/work-beauty-studio.webp">
+      <span class="num">01</span><img src="/img/thumb-beauty-studio.webp" alt="" width="64" height="64">
+      <span class="t"><span class="name">Kosmetikstudio, Deutschland</span><span class="what">Neuer Name, Logo, Google-Profil und Instagram-Look</span></span>
+      <span class="tag">Lokaler Betrieb</span><span class="yr">2026</span><span class="arr" aria-hidden="true">→</span></a></li>
+    <li class="row" data-k="brand"><a href="https://getrestreps.com" rel="noopener" data-peek="/img/work-restreps.webp">
+      <span class="num">02</span><img src="/img/thumb-restreps.webp" alt="" width="64" height="64">
+      <span class="t"><span class="name">RestReps</span><span class="what">Onlineshop, Produktseiten und Werbung. Unsere eigene US-Marke</span></span>
+      <span class="tag">Marke</span><span class="yr">2026</span><span class="arr" aria-hidden="true">↗</span></a></li>
+    <li class="row" data-k="creator"><a href="#case-author" data-peek="/img/work-author-songwriter.webp">
+      <span class="num">03</span><img src="/img/thumb-author-songwriter.webp" alt="" width="64" height="64">
+      <span class="t"><span class="name">Autor und Songwriter</span><span class="what">Videoplan, Skripte und Test-Clips für einen Roman, als kostenlose Probe</span></span>
+      <span class="tag">Kreative</span><span class="yr">2026</span><span class="arr" aria-hidden="true">→</span></a></li>
+    <li class="row" data-k="brand"><a href="https://hourlo.co" rel="noopener" data-peek="/img/work-hourlo.webp">
+      <span class="num">04</span><img src="/img/thumb-hourlo.webp" alt="" width="64" height="64">
+      <span class="t"><span class="name">hourlo.co</span><span class="what">Website unseres eigenen KI-Zeit-Checks</span></span>
+      <span class="tag">Marke</span><span class="yr">2026</span><span class="arr" aria-hidden="true">↗</span></a></li>
+    <li class="row" data-k="creator"><a href="https://www.youtube.com/@aktested" rel="noopener" data-peek="/img/work-ak-tested.webp">
+      <span class="num">05</span><img src="/img/thumb-ak-tested.webp" alt="" width="64" height="64">
+      <span class="t"><span class="name">AK Tested</span><span class="what">Schuh-Reviews und Shorts auf YouTube, unser eigener Kanal</span></span>
+      <span class="tag">Kreative</span><span class="yr">2026</span><span class="arr" aria-hidden="true">↗</span></a></li>
+    <li class="row offer"><a href="#check">
+      <span class="t"><span class="name">Ihr Betrieb als Nächstes</span><span class="what">Erst der kostenlose Google-Check. Das Profil kostet 249 €.</span></span>
+      <span class="go">Los →</span></a></li>
+  </ol>
+</section>
+<div class="peek" aria-hidden="true"></div>
+
+<section class="sec cases" aria-labelledby="cases-h">
+  <div class="head">
+    <h2 id="cases-h">Zwei Projekte, ohne Namen.</h2>
+    <p class="lead">Alle bleiben hier anonym, bis sie etwas anderes sagen. Ergebnisse kommen nur mit ihrem OK dazu, deshalb steht hier, was gemacht wurde.</p>
+  </div>
+  <div class="cases-grid">
+    <article class="case" id="case-beauty">
+      <div class="pic"><img src="/img/work-beauty-studio.webp" alt="" width="1200" height="806" loading="lazy"><span class="ill">Illustration, kein Kundenfoto</span></div>
+      <p class="meta">Kosmetikstudio · Deutschland · Kundin seit Okt. 2026</p>
+      <h3>Neuer Name, neuer Look und neues Google-Profil für ein Kosmetikstudio</h3>
+      <p class="did">Neuer Name, Logo, Google-Profil, Instagram-Look, Preisliste, Posts seit November, ein kleiner Werbe-Test.</p>
+      <p class="status"><b>Stand:</b> läuft weiter. Zahlen kommen hierher, sobald die Inhaberin OK sagt.</p>
+    </article>
+    <article class="case" id="case-author">
+      <div class="pic"><img src="/img/work-author-songwriter.webp" alt="" width="1200" height="806" loading="lazy"><span class="ill">Illustration, kein Kundenfoto</span></div>
+      <p class="meta">Autor und Songwriter · kostenlose Probe · 2026</p>
+      <h3>Kurze Videos, damit ein Roman seine Leser findet</h3>
+      <p class="did">Videoplan, Skripte, Test-Clips.</p>
+      <p class="status"><b>Stand:</b> im November 2026 als kostenlose Probe erstellt.</p>
+    </article>
   </div>
 </section>
 
-<section id="check" class="check">
-  <div class="wrap">
+<section class="sec check" id="check" aria-labelledby="check-h">
+  <div class="check-grid">
     <div>
-      <p class="kicker" style="color:inherit">Kostenlos, ohne Gespräch</p>
-      <h2>Schicken Sie mir Ihren Google-Link. Ich sage Ihnen, was <em>fehlt</em>.</h2>
-      <p>Ich prüfe Ihr Google-Profil in fünf Punkten und schreibe Ihnen innerhalb von zwei Tagen, was fehlt. Kostenlos, und das meiste können Sie selbst beheben.</p>
-      <div class="ctas">
-        <a class="btn btn-plum" href="mailto:anton@takeflare.com?subject=Kostenloser%20Google-Check&amp;body=Hallo%20Anton%2C%20hier%20ist%20der%20Link%20zu%20meinem%20Google-Profil%3A%20">Google-Link schicken <span class="arrow">→</span></a>
-      </div>
+      <h2 id="check-h">Schicken Sie mir Ihren Google-Link. Ich sage Ihnen, was fehlt.</h2>
+      <p class="lead">Ich prüfe Ihr Google-Profil in fünf Punkten und schreibe Ihnen innerhalb von zwei Tagen, was fehlt. Kostenlos, ohne Gespräch, und das meiste können Sie selbst beheben.</p>
+      <a class="btn" href="mailto:anton@takeflare.com?subject=Kostenloser%20Google-Check&amp;body=Hallo%20Anton%2C%20hier%20ist%20der%20Link%20zu%20meinem%20Google-Profil%3A%20">Google-Link schicken <span class="arrow">→</span></a>
       <p class="small">Den Link finden Sie in Google Maps unter Teilen, dann Link kopieren. Mehr brauche ich nicht.</p>
     </div>
-    <div class="note">
-      <h3>Der Fünf-Punkte-Check</h3>
-      <ol>
-        <li><span><b>Name und Kategorie</b><span>Weiß Google, was Sie sind, damit Sie bei den richtigen Suchen auftauchen?</span></span></li>
-        <li><span><b>Öffnungszeiten, Telefon, Adresse</b><span>Richtig und vollständig, auch an Feiertagen.</span></span></li>
-        <li><span><b>Fotos</b><span>Aktuell und hell, mit Ihrer Arbeit, nicht nur der Eingangstür.</span></span></li>
-        <li><span><b>Bewertungen und Antworten</b><span>Wie viele, wie aktuell, und ob Sie darauf antworten.</span></span></li>
-        <li><span><b>Website und Posts</b><span>Ein Link, der funktioniert, und etwas Neues im letzten Monat.</span></span></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section id="bekommen" class="reveal">
-  <div class="wrap">
-    <div class="head">
-      <p class="kicker">Was Sie bekommen</p>
-      <h2>Dinge, die Ihre Kunden <em>wirklich sehen</em>.</h2>
-      <p class="lead">Fürs Handy gebaut, in Ihren Farben und in der Sprache Ihrer Kunden.</p>
-    </div>
-    <div class="table">
-      <figure class="obj">
-        <div class="phone" aria-hidden="true">
-          <div class="map"></div>
-          <div class="body">
-            <div class="name">Studio Mira</div>
-            <div class="cat">Friseursalon · Berlin</div>
-            <div class="open">Geöffnet · bis 19 Uhr</div>
-            <div class="acts"><i>Anrufen</i><i>Route</i><i>Website</i></div>
-            <div class="pics"><i></i><i></i><i></i></div>
-            <div class="rows"><div><b>Preise</b><span>12 Leistungen</span></div><div><b>Termin</b><span>Online</span></div></div>
-          </div>
-        </div>
-        <figcaption>Google-Profil<span>Dort schauen Kunden aus der Nähe zuerst</span><em class="ex">Beispiel</em></figcaption>
-      </figure>
-      <figure class="obj">
-        <div class="paper" aria-hidden="true">
-          <div class="t">Studio Mira</div>
-          <div class="s">Preise</div>
-          <div class="r"><span>Schneiden, Föhnen</span><span></span><b>48</b></div>
-          <div class="r"><span>Farbe, ab</span><span></span><b>85</b></div>
-          <div class="r"><span>Föhnen</span><span></span><b>32</b></div>
-          <div class="r"><span>Kinderschnitt</span><span></span><b>22</b></div>
-          <div class="r"><span>Pflege</span><span></span><b>18</b></div>
-          <div class="f">Online buchen oder einfach vorbeikommen</div>
-        </div>
-        <figcaption>Preisliste<span>Für die Theke gedruckt, auch online</span><em class="ex">Beispiel</em></figcaption>
-      </figure>
-      <figure class="obj">
-        <div class="qr" aria-hidden="true">
-          <div class="t">Zufrieden mit Ihrem Besuch?</div>
-          <svg class="qr-code" viewBox="-1 -1 27 27" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h7v1h-7zM8 0h5v1h-5zM14 0h2v1h-2zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h2v1h-2zM15 1h2v1h-2zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM11 2h1v1h-1zM15 2h1v1h-1zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h3v1h-3zM13 3h2v1h-2zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM12 5h5v1h-5zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM12 6h3v1h-3zM18 6h7v1h-7zM10 7h1v1h-1zM14 7h3v1h-3zM0 8h1v1h-1zM5 8h2v1h-2zM8 8h1v1h-1zM11 8h2v1h-2zM15 8h3v1h-3zM20 8h1v1h-1zM24 8h1v1h-1zM1 9h2v1h-2zM7 9h1v1h-1zM10 9h4v1h-4zM15 9h3v1h-3zM19 9h2v1h-2zM23 9h1v1h-1zM3 10h4v1h-4zM8 10h2v1h-2zM12 10h1v1h-1zM16 10h1v1h-1zM18 10h2v1h-2zM0 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM12 11h1v1h-1zM16 11h6v1h-6zM0 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM8 12h2v1h-2zM12 12h2v1h-2zM15 12h3v1h-3zM19 12h1v1h-1zM21 12h3v1h-3zM1 13h1v1h-1zM5 13h3v1h-3zM9 13h3v1h-3zM14 13h2v1h-2zM19 13h2v1h-2zM22 13h2v1h-2zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h2v1h-2zM10 14h2v1h-2zM13 14h7v1h-7zM21 14h1v1h-1zM23 14h2v1h-2zM0 15h3v1h-3zM5 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM13 15h1v1h-1zM17 15h1v1h-1zM21 15h4v1h-4zM0 16h1v1h-1zM2 16h3v1h-3zM8 16h7v1h-7zM16 16h9v1h-9zM8 17h3v1h-3zM16 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM0 18h7v1h-7zM14 18h3v1h-3zM18 18h1v1h-1zM20 18h1v1h-1zM24 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h3v1h-3zM12 19h1v1h-1zM15 19h2v1h-2zM20 19h1v1h-1zM22 19h3v1h-3zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM9 20h1v1h-1zM11 20h3v1h-3zM15 20h6v1h-6zM22 20h3v1h-3zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM11 21h1v1h-1zM13 21h9v1h-9zM23 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM10 22h5v1h-5zM16 22h1v1h-1zM18 22h2v1h-2zM21 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h2v1h-2zM14 23h4v1h-4zM20 23h1v1h-1zM22 23h1v1h-1zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h8v1h-8zM19 24h2v1h-2zM22 24h3v1h-3z"/></svg>
-          <div class="stars">★★★★★</div>
-          <div class="s">Scannen und bewerten</div>
-        </div>
-        <figcaption>Bewertungskarte<span>Öffnet Ihre Google-Bewertungen</span><em class="ex">Beispiel</em></figcaption>
-      </figure>
-      <figure class="obj">
-        <div class="gram" aria-hidden="true">
-          <div class="top"><i></i>studio mira</div>
-          <div class="grid"><i>Neu</i><i></i><i></i><i></i><i>Zeiten</i><i></i><i></i><i></i><i>Preise</i></div>
-        </div>
-        <figcaption>Instagram<span>Jede Woche neue Posts</span><em class="ex">Beispiel</em></figcaption>
-      </figure>
-    </div>
-    <p class="table-note">Beispiele für einen ausgedachten Salon. Ihre bekommen Ihren Namen, Ihre Fotos und Ihre Farben.</p>
-  </div>
-</section>
-
-<section id="preise" class="prices-sec reveal">
-  <div class="wrap">
-    <div class="head">
-      <p class="kicker">Preise</p>
-      <h2>Feste Preise, und wie <em>lange</em> es dauert.</h2>
-      <p class="lead">Schriftlich vor dem Start. Nehmen Sie das ganze Startpaket oder nur das Stück, das Ihnen fehlt.</p>
-    </div>
-    <div class="prices">
-      <div class="pcard main">
-        <h3>Startpaket <span class="fbadge">Gründungspreis</span></h3>
-        <p class="big">690 €</p>
-        <p class="then">Für meine ersten drei Kunden. Danach 1.249 €.</p>
-        <span class="time">Live in etwa 4 Wochen</span>
-        <ul class="ticks">
-          <li>Name für Ihren Betrieb, falls Sie einen neuen brauchen</li>
-          <li>Logo, zwei Runden Entwürfe</li>
-          <li>Google-Unternehmensprofil, eingerichtet und ausgefüllt</li>
-          <li>Website, fürs Handy gebaut, auf Ihrer eigenen Domain</li>
-        </ul>
-        <p class="giveback"><b>Im Gegenzug:</b> ein kurzes, ehrliches Zitat von Ihnen für diese Seite, und ich darf das Vorher und Nachher Ihres Profils und Ihrer Website mit Ihrem Namen zeigen.</p>
-        <p class="pnote">Die Hälfte vorab, die Hälfte, wenn alles live ist.</p>
-        <a class="btn btn-main" href="mailto:anton@takeflare.com?subject=Gr%C3%BCndungsplatz">Gründungsplatz anfragen <span class="arrow">→</span></a>
-      </div>
-      <div class="stack">
-        <div class="pcard">
-          <div class="care">
-            <div><h3>Monatliche Betreuung</h3><p class="big">129 € <small>/ Monat</small></p></div>
-            <span class="time">Jede Woche Posts</span>
-          </div>
-          <p class="pnote" style="margin:14px 0 0">Posts geplant und veröffentlicht, und Ihr Google-Profil bleibt aktuell: Zeiten, Fotos, Preise.</p>
-        </div>
-        <div class="pcard">
-          <h3>Einzeln</h3>
-          <ul class="menu">
-            <li><span class="what">Google-Unternehmensprofil</span><span class="when">Etwa 1 Woche, plus Googles eigene Prüfung</span><span class="p">249 €</span></li>
-            <li><span class="what">Website</span><span class="when">Etwa 2 Wochen, auf Ihrer eigenen Domain</span><span class="p">550 €</span></li>
-            <li><span class="what">Logo</span><span class="when">Etwa 2 Wochen, zwei Runden Entwürfe</span><span class="p">300 €</span></li>
-            <li><span class="what">Name für Ihren Betrieb</span><span class="when">Etwa 1 Woche</span><span class="p">150 €</span></li>
-            <li><span class="what">Kleine Werbe-Tests</span><span class="when">Werbebudget zahlen Sie direkt an die Plattform</span><span class="p" style="font-size:20px">auf Anfrage</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="fine">Druck, Buchungstools und andere fremde Kosten sind nicht enthalten. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
-  </div>
-</section>
-
-<section id="ablauf" class="reveal">
-  <div class="wrap">
-    <div class="head">
-      <p class="kicker">Ablauf</p>
-      <h2>Vier Wochen, und bei jedem Schritt <em>entscheiden</em> Sie.</h2>
-      <p class="lead">So sieht ein Start meistens aus. Schneller, wenn Name und Logo schon da sind.</p>
-    </div>
-    <ol class="weeks">
-      <li><span class="wk">Woche 1</span><h3>Gespräch, dann ein Plan</h3><p>20 Minuten über Ihren Betrieb, dann eine Seite: was Sie sagen, wo, und was es kostet. Sie sagen ja, ändern etwas oder lassen es.</p></li>
-      <li><span class="wk">Woche 2</span><h3>Name und Logo</h3><p>Nur wenn Sie sie brauchen. Zwei Runden nummerierte Entwürfe, Sie wählen.</p></li>
-      <li><span class="wk">Woche 3</span><h3>Google und Website</h3><p>Ihr Google-Profil richtig ausgefüllt und eine Website, die auf dem Handy funktioniert.</p></li>
-      <li><span class="wk">Woche 4</span><h3>Sie sind live</h3><p>Instagram und Facebook eingerichtet, die ersten Posts sind draußen.</p></li>
-      <li><span class="wk">Danach jede Woche</span><h3>Dranbleiben</h3><p>Posts, mit Ihnen geplant und veröffentlicht, und ein Google-Profil, das aktuell bleibt.</p></li>
+    <ol class="lines points" aria-label="Der Fünf-Punkte-Check">
+      <li><span class="n">01</span><span><b>Name und Kategorie</b><span>Weiß Google, was Sie sind, damit Sie bei den richtigen Suchen auftauchen?</span></span></li>
+      <li><span class="n">02</span><span><b>Öffnungszeiten, Telefon, Adresse</b><span>Richtig und vollständig, auch an Feiertagen.</span></span></li>
+      <li><span class="n">03</span><span><b>Fotos</b><span>Aktuell und hell, mit Ihrer Arbeit, nicht nur der Eingangstür.</span></span></li>
+      <li><span class="n">04</span><span><b>Bewertungen und Antworten</b><span>Wie viele, wie aktuell, und ob Sie darauf antworten.</span></span></li>
+      <li><span class="n">05</span><span><b>Website und Posts</b><span>Ein Link, der funktioniert, und etwas Neues im letzten Monat.</span></span></li>
     </ol>
   </div>
 </section>
 
-<section id="arbeiten" class="reveal">
-  <div class="wrap">
-    <div class="head">
-      <p class="kicker">Aktuelle Arbeiten</p>
-      <h2>Echte Projekte, <em>ohne Namen</em>.</h2>
-      <p class="lead">Kunden bleiben hier anonym, bis sie etwas anderes sagen. Ergebnisse kommen nur mit dem OK der Inhaberin oder des Inhabers dazu, deshalb steht hier, was gemacht wurde.</p>
-    </div>
-    <div class="work">
-      <article class="wcard">
-        <img class="cover" src="/img/work-beauty-studio.jpg" alt="" width="1200" height="806" loading="lazy">
-        <div class="in">
-          <p class="meta">Kosmetikstudio · Deutschland · seit Okt. 2026</p>
-          <h3>Ein neuer Auftritt für ein Studio, das aus seinem alten Look herausgewachsen war</h3>
-          <ul class="chips"><li>Neuer Name</li><li>Logo</li><li>Google-Profil</li><li>Instagram-Look</li><li>Preisliste</li><li>Ein Monat Posts</li></ul>
-          <p class="status"><b>Stand:</b> Der erste Monat Posts läuft. Zahlen kommen hierher, sobald die Inhaberin OK sagt.</p>
-        </div>
-      </article>
-      <article class="wcard">
-        <img class="cover" src="/img/work-author-songwriter.jpg" alt="" width="1200" height="806" loading="lazy">
-        <div class="in">
-          <p class="meta">Autor und Songwriter · 2026</p>
-          <h3>Kurze Videos, damit ein neuer Roman seine Leser findet</h3>
-          <ul class="chips"><li>Videoplan</li><li>Skripte</li><li>Test-Clips</li></ul>
-          <p class="status"><b>Stand:</b> Skripte fertig, erste Clips im Test.</p>
-        </div>
-      </article>
-    </div>
+<section class="sec prices" id="preise" aria-labelledby="prices-h">
+  <div class="head">
+    <h2 id="prices-h">Drei Schritte. Sie können nach jedem aufhören.</h2>
+    <p class="lead">Feste Preise, schriftlich vor dem Start.</p>
   </div>
+  <ol class="index ladder">
+    <li class="row"><a href="mailto:anton@takeflare.com?subject=Kostenloser%20Google-Check&amp;body=Hallo%20Anton%2C%20hier%20ist%20der%20Link%20zu%20meinem%20Google-Profil%3A%20">
+      <span class="num">Schritt 1</span>
+      <span class="t"><span class="name">Kostenloser Google-Check</span><span class="what">Fünf Punkte per E-Mail: was Ihrem Google-Profil fehlt und wie Sie es beheben</span></span>
+      <span class="tag">Antwort in 2 Tagen</span><span class="price">0 €</span><span class="arr" aria-hidden="true">→</span></a></li>
+    <li class="row"><a href="mailto:anton@takeflare.com?subject=Google-Profil">
+      <span class="num">Schritt 2</span>
+      <span class="t"><span class="name">Google-Profil, fertig eingerichtet</span><span class="what">Eingerichtet und ausgefüllt: Name und Kategorie, Öffnungszeiten, Fotos und Leistungen</span></span>
+      <span class="tag">Etwa 1 Woche, plus Googles Prüfung</span><span class="price">249 €</span><span class="arr" aria-hidden="true">→</span></a></li>
+    <li class="row offer"><a href="mailto:anton@takeflare.com?subject=Gr%C3%BCndungsplatz">
+      <span class="t"><span class="name">Schritt 3 · Startpaket zum Gründungspreis</span><span class="what">Name für Ihren Betrieb, falls nötig, Logo in zwei Runden, Google-Profil und eine Website fürs Handy auf Ihrer eigenen Domain. Live in etwa 4 Wochen. Für meine ersten drei Kunden, danach 1.249 €.</span></span>
+      <span class="go">690 €</span></a></li>
+  </ol>
+  <p class="terms"><b>Im Gegenzug für den Gründungspreis:</b> ein kurzes, ehrliches Zitat von Ihnen für diese Seite, und ich darf das Vorher und Nachher Ihres Profils und Ihrer Website mit Ihrem Namen zeigen, als Gründungskunde gekennzeichnet. Die Hälfte vorab, die Hälfte, wenn alles live ist.</p>
+  <div class="extra">
+    <h3>Auch einzeln</h3>
+    <ul class="lines menu">
+      <li><span class="what">Monatliche Betreuung</span><span class="when">Jede Woche Posts, und Ihr Google-Profil bleibt aktuell: Zeiten, Fotos, Preise</span><span class="p">129 € <small>/ Monat</small></span></li>
+      <li><span class="what">Website</span><span class="when">Etwa 2 Wochen, auf Ihrer eigenen Domain</span><span class="p">550 €</span></li>
+      <li><span class="what">Logo</span><span class="when">Etwa 2 Wochen, zwei Runden Entwürfe</span><span class="p">300 €</span></li>
+      <li><span class="what">Name für Ihren Betrieb</span><span class="when">Etwa 1 Woche</span><span class="p">150 €</span></li>
+      <li><span class="what">Kleine Werbe-Tests</span><span class="when">Werbebudget zahlen Sie direkt an die Plattform</span><span class="p ask">auf Anfrage</span></li>
+    </ul>
+  </div>
+  <p class="fine">Druck, Buchungstools und andere fremde Kosten sind nicht enthalten. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
 </section>
 
-<section id="ueber" class="reveal">
-  <div class="wrap about">
-    <p class="quote">„Jeder Umzug hieß: wieder bei null anfangen. Das ist eigentlich der größte Teil von <em>Marketing</em>.“</p>
-    <div class="body">
-      <p class="kicker">Über mich</p>
-      <h2>Das violette „ak“ im Logo bin ich.</h2>
+<section class="sec how" id="ablauf" aria-labelledby="how-h">
+  <div class="head">
+    <h2 id="how-h">Vier Wochen, und bei jedem Schritt entscheiden Sie.</h2>
+    <p class="lead">So sieht ein Start meistens aus. Schneller, wenn Name und Logo schon da sind.</p>
+  </div>
+  <ol class="lines weeks">
+    <li><span class="wk">Woche 1</span><h3>Gespräch, dann ein Plan</h3><p>20 Minuten über Ihren Betrieb, dann eine Seite: was Sie sagen, wo, und was es kostet. Sie sagen ja, ändern etwas oder lassen es.</p></li>
+    <li><span class="wk">Woche 2</span><h3>Name und Logo</h3><p>Nur wenn Sie sie brauchen. Zwei Runden nummerierte Entwürfe, Sie wählen.</p></li>
+    <li><span class="wk">Woche 3</span><h3>Google und Website</h3><p>Ihr Google-Profil richtig ausgefüllt und eine Website, die auf dem Handy funktioniert.</p></li>
+    <li><span class="wk">Woche 4</span><h3>Sie sind live</h3><p>Google-Profil und Website gehen online. Social-Media-Konten und Posts gehören zur monatlichen Betreuung.</p></li>
+    <li><span class="wk">Danach jede Woche</span><h3>Dranbleiben</h3><p>Posts, mit Ihnen geplant und veröffentlicht, und ein Google-Profil, das aktuell bleibt.</p></li>
+  </ol>
+</section>
+
+<section class="sec about" id="ueber" aria-labelledby="about-h">
+  <div class="about-grid">
+    <figure class="portrait"><img src="/img/anton.jpg" alt="Anton Küppers, der Takeflare betreibt" width="640" height="800" loading="lazy"></figure>
+    <div class="about-body">
+      <h2 id="about-h">Das violette „ak“ im Logo bin ich.</h2>
       <p>Ich bin in sieben Ländern aufgewachsen, bevor ich in Berlin angekommen bin. Jeder Umzug hieß: neue Sprache, neue Leute, neue Gründe, warum sie mir vertrauen sollten.</p>
       <p>Ich habe im Social-Media-Bereich gearbeitet und mache jetzt das Ganze für kleine Betriebe und Kreative: Name, Look, Google-Profil, Posts. Sie sprechen vom ersten Gespräch bis zum hundertsten Post mit mir.</p>
       <p>Für Entwürfe und Recherche nutze ich KI, deshalb geht es schnell. Jedes Design und jeder Post wird trotzdem von einem Menschen ausgewählt, erst von mir, dann von Ihnen.</p>
@@ -438,58 +367,70 @@
   </div>
 </section>
 
-<section class="reveal" style="padding-top:40px">
-  <div class="wrap">
-    <div class="head"><p class="kicker">Fragen</p><h2>Bevor Sie fragen.</h2></div>
-    <div class="faq">
-      <details><summary>Warum kostet der Start 690 €?</summary><p>Takeflare ist neu, und ich möchte drei Betriebe zeigen können. Die ersten drei bekommen das ganze Startpaket für 690 € statt 1.249 €. Im Gegenzug darf ich Ihr Vorher und Nachher und ein kurzes Zitat von Ihnen auf dieser Seite zeigen, als Gründungskunde gekennzeichnet. Nach drei Kunden gilt wieder 1.249 €.</p></details>
-      <details><summary>Ist der Google-Check wirklich kostenlos?</summary><p>Ja. Sie schicken den Link, ich schicke Ihnen die fünf Punkte und was zu tun ist. Kein Gespräch, und nichts weiter, außer Sie schreiben zurück.</p></details>
-      <details><summary>Arbeiten Sie auch mit Betrieben außerhalb Deutschlands?</summary><p>Ja. Alles läuft remote, per Videocall, WhatsApp oder E-Mail und über geteilte Dateien. Sie müssen nicht in Berlin sein.</p></details>
-      <details><summary>In welchen Sprachen?</summary><p>Deutsch, Englisch und Russisch, im Gespräch und in den Posts und Seiten selbst.</p></details>
-      <details><summary>Wem gehören die Konten?</summary><p>Ihnen. Google-Profil, Domain und Social-Media-Konten laufen auf Ihren Namen. Ich bekomme Zugriff für die Arbeit, und die Schlüssel bleiben bei Ihnen, falls wir einmal aufhören.</p></details>
-      <details><summary>Wie lange dauert es, bis alles live ist?</summary><p>Rechnen Sie mit etwa vier Wochen ab dem ersten Gespräch. Schneller, wenn Name und Logo schon da sind, langsamer, wenn wir bei den Entwürfen öfter hin und her gehen.</p></details>
-      <details><summary>Muss ich selbst posten oder filmen?</summary><p>Nein. Ein paar Fotos von Ihrem Laden und Ihrer Arbeit helfen sehr, aber Texte, Design und Veröffentlichung übernehme ich. Sie geben jeden Post vorher frei.</p></details>
-      <details><summary>Kann ich mit einem einzelnen Teil anfangen?</summary><p>Klar. Viele starten mit dem Google-Profil, weil Kunden aus der Nähe dort zuerst schauen.</p></details>
-    </div>
-  </div>
+<section class="sec faq-sec" aria-labelledby="faq-h">
+  <div class="head"><h2 id="faq-h">Bevor Sie fragen.</h2></div>
+  <ul class="lines faq">
+    <li><details><summary>Ist der Google-Check wirklich kostenlos?</summary><p>Ja. Sie schicken den Link, ich schicke Ihnen die fünf Punkte und was zu tun ist. Kein Gespräch, und nichts weiter, außer Sie schreiben zurück.</p></details></li>
+    <li><details><summary>Warum kostet der Start 690 €?</summary><p>Takeflare ist neu, und ich möchte drei Betriebe zeigen können. Die ersten drei bekommen das ganze Startpaket für 690 €. Danach kostet es 1.249 €. Im Gegenzug darf ich Ihr Vorher und Nachher und ein kurzes Zitat von Ihnen auf dieser Seite zeigen, als Gründungskunde gekennzeichnet.</p></details></li>
+    <li><details><summary>Arbeiten Sie auch mit Betrieben außerhalb Deutschlands?</summary><p>Ja. Alles läuft remote, per Videocall, WhatsApp oder E-Mail und über geteilte Dateien. Sie müssen nicht in Berlin sein.</p></details></li>
+    <li><details><summary>In welchen Sprachen?</summary><p>Deutsch, Englisch und Russisch, im Gespräch und in den Posts und Seiten selbst.</p></details></li>
+    <li><details><summary>Wem gehören die Konten?</summary><p>Ihnen. Google-Profil, Domain und Social-Media-Konten laufen auf Ihren Namen. Ich bekomme Zugriff für die Arbeit, und die Schlüssel bleiben bei Ihnen, falls wir einmal aufhören.</p></details></li>
+    <li><details><summary>Wie lange dauert es, bis alles live ist?</summary><p>Rechnen Sie mit etwa vier Wochen ab dem ersten Gespräch. Schneller, wenn Name und Logo schon da sind, langsamer, wenn wir bei den Entwürfen öfter hin und her gehen.</p></details></li>
+    <li><details><summary>Muss ich selbst posten oder filmen?</summary><p>Nein. Ein paar Fotos von Ihrem Laden und Ihrer Arbeit helfen sehr, aber Texte, Design und Veröffentlichung übernehme ich. Sie geben jeden Post vorher frei.</p></details></li>
+    <li><details><summary>Kann ich mit einem einzelnen Teil anfangen?</summary><p>Klar. Das Google-Profil ist der übliche erste Schritt, weil Kunden aus der Nähe dort oft zuerst schauen.</p></details></li>
+  </ul>
 </section>
 
-<section class="final">
-  <div class="wrap">
-    <h2>Erzählen Sie mir von Ihrem <em>Betrieb</em>.</h2>
-    <p class="lead">Starten Sie mit dem kostenlosen Google-Check oder buchen Sie ein 20-Minuten-Gespräch. So oder so haben Sie danach mindestens eine Sache, die Sie noch am selben Tag selbst verbessern können.</p>
-    <div class="ctas">
-      <a class="btn btn-main" href="mailto:anton@takeflare.com?subject=Kostenloser%20Google-Check&amp;body=Hallo%20Anton%2C%20hier%20ist%20der%20Link%20zu%20meinem%20Google-Profil%3A%20">Kostenloser Google-Check <span class="arrow">→</span></a>
-      <a class="btn btn-line" href="mailto:anton@takeflare.com?subject=Kostenloses%20Gespr%C3%A4ch">20-Minuten-Gespräch buchen</a>
-    </div>
-    <span class="or">oder schreiben Sie an <a href="mailto:anton@takeflare.com">anton@takeflare.com</a></span>
+<section class="sec final" aria-labelledby="final-h">
+  <h2 id="final-h">Erzählen Sie mir von Ihrem <em>Betrieb</em>.</h2>
+  <p class="lead">Starten Sie mit dem kostenlosen Google-Check, oder schreiben Sie mir für ein 20-Minuten-Gespräch. So oder so haben Sie danach mindestens eine Sache, die Sie noch am selben Tag selbst verbessern können.</p>
+  <div class="ctas">
+    <a class="btn" href="mailto:anton@takeflare.com?subject=Kostenloser%20Google-Check&amp;body=Hallo%20Anton%2C%20hier%20ist%20der%20Link%20zu%20meinem%20Google-Profil%3A%20">Kostenloser Google-Check <span class="arrow">→</span></a>
+    <a class="btn btn-line" href="mailto:anton@takeflare.com?subject=Kostenloses%20Gespr%C3%A4ch">Gespräch per E-Mail anfragen</a>
   </div>
+  <span class="or">oder schreiben Sie an <a href="mailto:anton@takeflare.com">anton@takeflare.com</a></span>
 </section>
 
 </main>
 
-<footer class="big">
-  <div class="wrap">
-    <p class="giant" aria-hidden="true">t<b>ak</b>eflare</p>
-    <div class="foot-row">
-      <span>Takeflare wird betrieben von Anton Claudius Küppers, Berlin. Gefunden werden. Gewählt werden.</span>
-      <nav><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/" hreflang="en">English</a><a href="https://www.instagram.com/takeflare_/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@takeflare_" rel="noopener">TikTok</a></nav>
-    </div>
-  </div>
+<footer class="foot">
+  <a class="wm" href="/de/" aria-label="takeflare, zur Startseite">t<b>ak</b>eflare</a>
+  <span>Takeflare wird betrieben von Anton Claudius Küppers, Berlin.</span>
+  <nav aria-label="Fußzeile"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/" hreflang="en">English</a><a href="https://www.instagram.com/takeflare_/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@takeflare_" rel="noopener">TikTok</a></nav>
 </footer>
 
 <script>
-document.documentElement.classList.add('js');
 (function () {
   var nav = document.querySelector('.nav');
   var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, { rootMargin: '0px 0px -10% 0px' });
-  els.forEach(function (e) { io.observe(e); });
+
+  // filters: misses close up fast, the rest move together; screen readers hear the count
+  var rows = [].slice.call(document.querySelectorAll('.wall .row[data-k]'));
+  var btns = [].slice.call(document.querySelectorAll('.filters button'));
+  var stat = document.getElementById('fstat');
+  btns.forEach(function (b) { b.addEventListener('click', function () {
+    btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    var f = b.dataset.f, n = 0;
+    rows.forEach(function (r) { var out = f !== 'all' && r.dataset.k !== f; r.classList.toggle('out', out); r.inert = out; if (!out) n++; });
+    stat.textContent = stat.dataset.msg.replace('{n}', n);
+  }); });
+
+  // desktop: a preview follows the cursor, only on hover screens and without Reduce Motion
+  var peek = document.querySelector('.peek'), pimg = new Image(); pimg.alt = ''; peek.appendChild(pimg);
+  var fine = window.matchMedia('(hover:hover) and (min-width:860px)').matches;
+  var still = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var tx = 0, ty = 0, x = 0, y = 0, raf = 0;
+  function loop() { x += (tx - x) * .18; y += (ty - y) * .18; peek.style.setProperty('--x', x + 'px'); peek.style.setProperty('--y', y + 'px');
+    if (Math.abs(tx - x) > .3 || Math.abs(ty - y) > .3) raf = requestAnimationFrame(loop); else raf = 0; }
+  function aim(e) { tx = e.clientX + 24; ty = e.clientY - 120; if (!raf) raf = requestAnimationFrame(loop); }
+  if (fine && !still) {
+    document.querySelectorAll('[data-peek]').forEach(function (a) {
+      a.addEventListener('mouseenter', function (e) { pimg.src = a.dataset.peek; if (!peek.classList.contains('on')) { x = tx = e.clientX + 24; y = ty = e.clientY - 120; } peek.classList.add('on'); aim(e); });
+      a.addEventListener('mousemove', aim);
+      a.addEventListener('mouseleave', function () { peek.classList.remove('on'); });
+    });
+  }
 })();
 </script>
 </body>
